@@ -41,18 +41,35 @@ Total: **339,242** lines of code across **1037** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 372 · **Open PRs**: 79 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 54068
+- **Releases**: 6 · **Merged PRs**: 397 · **Open PRs**: 56 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 54068
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 33 | 72 | 0 | 0 | 2 |
-| last60d | 2026-09-29 | 3 | 58 | 72 | 0 | 0 | 2 |
-| 90d | 2026-08-30 | 3 | 61 | 72 | 0 | 0 | 2 |
-| last180d | 2026-06-01 | 3 | 85 | 74 | 0 | 0 | 8 |
-| 360d | 2025-12-03 | 4 | 143 | 75 | 0 | 0 | 379 |
-| last720d | 2024-12-08 | 6 | 275 | 79 | 0 | 0 | 943 |
+| 30d | 2026-10-30 | 2 | 58 | 49 | 0 | 0 | 2 |
+| last60d | 2026-09-30 | 3 | 83 | 49 | 0 | 0 | 2 |
+| 90d | 2026-08-31 | 3 | 86 | 49 | 0 | 0 | 2 |
+| last180d | 2026-06-02 | 3 | 109 | 51 | 0 | 0 | 4 |
+| 360d | 2025-12-04 | 4 | 168 | 52 | 0 | 0 | 379 |
+| last720d | 2024-12-09 | 6 | 300 | 56 | 0 | 0 | 943 |
+
+## Distribution status
+
+Reported by **103** distros on [repology.org](https://repology.org/project/breezy). **2** are ✅ on the latest upstream release, **92** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.3.22` | ⚠️ outdated |
+| Debian 14 | `3.3.22` | ⚠️ outdated |
+| Debian 13 | `3.3.11` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.3.21` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.3.5` | ⚠️ outdated |
+| Arch | `3.3.22` | ⚠️ outdated |
+| Homebrew | `3.3.25` | ✅ latest |
+| Fedora rawhide | `3.3.21` | ⚠️ outdated |
+| Nix unstable | `3.3.21` | ⚠️ outdated |
+| Alpine edge | `3.3.15` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +80,4 @@ Install metadata for breezy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:33:51Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:56:23Z._
