@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/breezy-team/breezy/releases/438591331",
-  "assets_url": "https://api.github.com/repos/breezy-team/breezy/releases/438591331/assets",
-  "upload_url": "https://uploads.github.com/repos/breezy-team/breezy/releases/438591331/assets{?name,label}",
-  "html_url": "https://github.com/breezy-team/breezy/releases/tag/brz-3.3.25",
-  "id": 438591331,
+  "url": "https://api.github.com/repos/breezy-team/breezy/releases/465701664",
+  "assets_url": "https://api.github.com/repos/breezy-team/breezy/releases/465701664/assets",
+  "upload_url": "https://uploads.github.com/repos/breezy-team/breezy/releases/465701664/assets{?name,label}",
+  "html_url": "https://github.com/breezy-team/breezy/releases/tag/brz-3.3.26",
+  "id": 465701664,
   "author": {
     "login": "jelmer",
     "id": 49032,
@@ -25,32 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOB-NI1s4aJF9j",
-  "tag_name": "brz-3.3.25",
+  "node_id": "RE_kwDOB-NI1s4bwgsg",
+  "tag_name": "brz-3.3.26",
   "target_commitish": "main",
-  "name": "brz-3.3.25",
+  "name": "brz-3.3.26",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-08T23:19:11Z",
-  "updated_at": "2026-11-08T23:19:24Z",
-  "published_at": "2026-11-08T23:19:24Z",
+  "created_at": "2026-12-02T01:47:48Z",
+  "updated_at": "2026-12-02T01:47:51Z",
+  "published_at": "2026-12-02T01:47:51Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/breezy-team/breezy/tarball/brz-3.3.25",
-  "zipball_url": "https://api.github.com/repos/breezy-team/breezy/zipball/brz-3.3.25",
-  "body": " * git: Clone submodules whose URL is scp-like (`git@example.com:team/lib.git`) or starts with `ssh://`, using `git+ssh`.\n * Read chunked HTTP responses to their end before reusing the connection. This fixes `brz push` of large git branches, mostly over HTTPS.\n * Do not resend a request whose body came from an already consumed iterator or file; a push sent an empty pack.\n * gitlab: Accept numeric project ids.\n * git: Ignore peeled `^{}` lines in `info/refs` over dumb HTTP. Branching a repository with an annotated tag failed with `RefFormatError`.\n * `workspace.check_clean_tree` no longer hashes files inside `.gitignore`'d directories on git working trees.\n",
-  "reactions": {
-    "url": "https://api.github.com/repos/breezy-team/breezy/releases/438591331/reactions",
-    "total_count": 1,
-    "+1": 0,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 1,
-    "rocket": 0,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/breezy-team/breezy/tarball/brz-3.3.26",
+  "zipball_url": "https://api.github.com/repos/breezy-team/breezy/zipball/brz-3.3.26",
+  "body": "New commands and options:\n\n * `brz commit --add` adds unknown files before committing, `--edit` opens the editor on a message given with `--message` or `--file`, and `--message-encoding` picks the encoding of the `--file` input.\n * `brz merge --check-conflicts` reports whether a merge would conflict without touching the working tree.\n * `brz branches --merged` / `--no-merged` filter colocated branches by whether they are merged into the active branch.\n * `brz tag --local` tags only the local branch of a bound checkout; `brz tag --prune-dangling` deletes tags pointing outside the branch's ancestry; `brz untag` is equivalent to `brz tag --delete`.\n * `brz branch --uncommitted` also carries over uncommitted changes from the source tree.\n * `brz revert --ignore-unversioned`, `brz ignore --unknowns`, `brz status --all`, `brz modified --revision`, `brz unshelve --show-base` and `brz ignored PATH`.\n * `brz dir` is an alias for `brz ls`.\n * `brz break-lock` asks for extra confirmation when the lock holder still appears to be running locally.\n * `brz send` expands aliases such as `:parent` or `lp:...` before writing the merge directive.\n * `brz version` lists the plugin search paths.\n\nBug fixes:\n\n * git: Fetching into a local git repository on Windows no longer fails with `NameError: name 'suppress' is not defined`.\n * git: Write the working tree index through its transport; a failed write truncated the index.\n * git: Close `.pack` and `.idx` files promptly when a working tree or branch is dropped.\n * gitlab: Find a GitLab instance on an IPv6 address.\n * github, gitlab: Give the full URL in `UnexpectedHttpStatus`.\n * Committing a content filtered working tree file no longer raises `AttributeError` on `FilteredStat`.\n * `brz branches` inside a treeless shared repository lists its branches.\n * `brz rm --verbose` no longer fails on tracked files already deleted from disk.\n * `brz lookup-revision` with an out-of-range revno, duplicate keys in config files, and `lp://project` or empty `lp:` URLs now give user errors rather than tracebacks.\n * The \"branches have diverged\" error from `brz push` names both branches and suggests next steps.\n\nAPI:\n\n * `breezy.initialize(load_plugins=True)` loads installed plugins.\n * `breezy.conflicts.hooks` with a `post_resolved` hook.\n * `urlutils.join_segment_parameters_encoded` and `urlutils.split_segment_parameters_decoded`.\n * `trace.log_exception_quietly` accepts `exc_info`.\n\nDocumentation: new help topics `cherrypick`, `directory-services`, `file-ids` and `plugins`, new user guide sections on SSH keys, content filters and pending merges, and assorted clarifications in command help.\n\nSee `doc/en/release-notes/brz-3.3.txt` for the full list.\n"
 }
