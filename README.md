@@ -47,12 +47,12 @@ Total: **339,242** lines of code across **1037** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 94 | 62 | 0 | 0 | 2 |
-| last60d | 2026-10-06 | 4 | 110 | 62 | 0 | 0 | 2 |
-| 90d | 2026-09-06 | 4 | 124 | 62 | 0 | 0 | 2 |
-| last180d | 2026-06-08 | 4 | 142 | 62 | 0 | 0 | 4 |
-| 360d | 2025-12-10 | 5 | 206 | 65 | 0 | 0 | 379 |
-| last720d | 2024-12-15 | 7 | 338 | 69 | 0 | 0 | 943 |
+| 30d | 2026-11-06 | 2 | 92 | 62 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 4 | 109 | 62 | 0 | 0 | 2 |
+| 90d | 2026-09-07 | 4 | 124 | 62 | 0 | 0 | 2 |
+| last180d | 2026-06-09 | 4 | 142 | 62 | 0 | 0 | 3 |
+| 360d | 2025-12-11 | 5 | 206 | 65 | 0 | 0 | 379 |
+| last720d | 2024-12-16 | 7 | 338 | 69 | 0 | 0 | 943 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for breezy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:09:39Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:14:28Z._
