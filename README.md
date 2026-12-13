@@ -41,35 +41,18 @@ Total: **339,242** lines of code across **1037** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 531 · **Open PRs**: 182 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 54068
+- **Releases**: 7 · **Merged PRs**: 567 · **Open PRs**: 193 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 54068
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 155 | 141 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 4 | 179 | 167 | 0 | 0 | 2 |
-| 90d | 2026-09-13 | 4 | 220 | 175 | 0 | 0 | 2 |
-| last180d | 2026-06-15 | 4 | 237 | 175 | 0 | 0 | 3 |
-| 360d | 2025-12-17 | 5 | 302 | 178 | 0 | 0 | 379 |
-| last720d | 2024-12-22 | 7 | 434 | 182 | 0 | 0 | 943 |
-
-## Distribution status
-
-Reported by **103** distros on [repology.org](https://repology.org/project/breezy). **3** are ✅ on the latest upstream release, **91** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.3.22` | ⚠️ outdated |
-| Debian 14 | `3.3.22` | ⚠️ outdated |
-| Debian 13 | `3.3.11` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.3.21` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.3.5` | ⚠️ outdated |
-| Arch | `3.3.22` | ⚠️ outdated |
-| Homebrew | `3.3.26` | ✅ latest |
-| Fedora rawhide | `3.3.21` | ⚠️ outdated |
-| Nix unstable | `3.3.21` | ⚠️ outdated |
-| Alpine edge | `3.3.15` | ⚠️ outdated |
+| 30d | 2026-11-13 | 1 | 190 | 162 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 4 | 214 | 184 | 0 | 0 | 2 |
+| 90d | 2026-09-14 | 4 | 256 | 186 | 0 | 0 | 2 |
+| last180d | 2026-06-16 | 4 | 271 | 186 | 0 | 0 | 2 |
+| 360d | 2025-12-18 | 5 | 336 | 189 | 0 | 0 | 366 |
+| last720d | 2024-12-23 | 7 | 470 | 193 | 0 | 0 | 943 |
 
 ## Improve this data
 
@@ -80,4 +63,4 @@ Install metadata for breezy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:41:15Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:04:48Z._
