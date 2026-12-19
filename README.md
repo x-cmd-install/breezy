@@ -41,18 +41,18 @@ Total: **339,242** lines of code across **1037** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 602 · **Open PRs**: 152 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 54068
+- **Releases**: 7 · **Merged PRs**: 614 · **Open PRs**: 144 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 54068
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 214 | 145 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 4 | 246 | 145 | 0 | 0 | 2 |
-| 90d | 2026-09-19 | 4 | 288 | 145 | 0 | 0 | 2 |
-| last180d | 2026-06-21 | 4 | 305 | 145 | 0 | 0 | 2 |
-| 360d | 2025-12-23 | 5 | 367 | 148 | 0 | 0 | 366 |
-| last720d | 2024-12-28 | 7 | 505 | 152 | 0 | 0 | 943 |
+| 30d | 2026-11-19 | 1 | 226 | 137 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 4 | 256 | 137 | 0 | 0 | 2 |
+| 90d | 2026-09-20 | 4 | 299 | 137 | 0 | 0 | 2 |
+| last180d | 2026-06-22 | 4 | 317 | 137 | 0 | 0 | 2 |
+| 360d | 2025-12-24 | 5 | 379 | 140 | 0 | 0 | 366 |
+| last720d | 2024-12-29 | 7 | 517 | 144 | 0 | 0 | 943 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for breezy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:06:11Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:04:25Z._
