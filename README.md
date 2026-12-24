@@ -14,11 +14,11 @@ x install breezy
 
 ## Code insight
 
-Total: **339,242** lines of code across **1037** files in the top 5 languages.
+Total: **339,239** lines of code across **1037** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 307,746 | 34,622 | 41,174 | 925 |
+| Python | 307,743 | 34,621 | 41,174 | 925 |
 | Rust | 16,867 | 467 | 2,082 | 85 |
 | Svg | 12,900 | 8 | 0 | 8 |
 | Toml | 447 | 5 | 68 | 16 |
@@ -33,7 +33,7 @@ Total: **339,242** lines of code across **1037** files in the top 5 languages.
 ## Release
 
 - **Latest**: `brz-3.3.26` (2026-12-02)
-- **Last commit**: 2026-11-06
+- **Last commit**: 2026-12-23
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **339,242** lines of code across **1037** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 690 · **Open PRs**: 75 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 54068
+- **Releases**: 7 · **Merged PRs**: 726 · **Open PRs**: 45 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 54070
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 293 | 42 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 3 | 329 | 68 | 0 | 0 | 2 |
-| 90d | 2026-09-24 | 4 | 375 | 68 | 0 | 0 | 2 |
-| last180d | 2026-06-26 | 4 | 393 | 68 | 0 | 0 | 2 |
-| 360d | 2025-12-28 | 5 | 455 | 71 | 0 | 0 | 366 |
-| last720d | 2025-01-02 | 7 | 593 | 75 | 0 | 0 | 943 |
+| 30d | 2026-11-24 | 1 | 328 | 13 | 0 | 0 | 2 |
+| last60d | 2026-10-25 | 3 | 364 | 39 | 0 | 0 | 4 |
+| 90d | 2026-09-25 | 4 | 410 | 39 | 0 | 0 | 4 |
+| last180d | 2026-06-27 | 4 | 428 | 39 | 0 | 0 | 4 |
+| 360d | 2025-12-29 | 5 | 491 | 41 | 0 | 0 | 368 |
+| last720d | 2025-01-03 | 7 | 629 | 45 | 0 | 0 | 945 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for breezy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:47:12Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:45:14Z._
