@@ -33,7 +33,7 @@ Total: **339,239** lines of code across **1037** files in the top 5 languages.
 ## Release
 
 - **Latest**: `brz-3.3.26` (2026-12-02)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **339,239** lines of code across **1037** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 726 · **Open PRs**: 45 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 54070
+- **Releases**: 7 · **Merged PRs**: 734 · **Open PRs**: 36 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 54072
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 328 | 13 | 0 | 0 | 2 |
-| last60d | 2026-10-25 | 3 | 364 | 39 | 0 | 0 | 4 |
-| 90d | 2026-09-25 | 4 | 410 | 39 | 0 | 0 | 4 |
-| last180d | 2026-06-27 | 4 | 428 | 39 | 0 | 0 | 4 |
-| 360d | 2025-12-29 | 5 | 491 | 41 | 0 | 0 | 368 |
-| last720d | 2025-01-03 | 7 | 629 | 45 | 0 | 0 | 945 |
+| 30d | 2026-11-25 | 1 | 335 | 6 | 0 | 0 | 4 |
+| last60d | 2026-10-26 | 3 | 371 | 31 | 0 | 0 | 6 |
+| 90d | 2026-09-26 | 4 | 418 | 31 | 0 | 0 | 6 |
+| last180d | 2026-06-28 | 4 | 436 | 31 | 0 | 0 | 6 |
+| 360d | 2025-12-30 | 5 | 499 | 33 | 0 | 0 | 370 |
+| last720d | 2025-01-04 | 7 | 637 | 36 | 0 | 0 | 947 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for breezy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:45:14Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:14:20Z._
