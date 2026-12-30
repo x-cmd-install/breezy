@@ -1,302 +1,5 @@
-- repo: alpine_3_18
-  subrepo: community
-  srcname: breezy
-  binname: breezy
-  visiblename: breezy
-  version: 3.3.2
-  origversion: 3.3.2-r0
-  status: outdated
-  summary: Decentralized revision control system
-  maintainers:
-    - xpecex@outlook.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_18
-  subrepo: community
-  srcname: breezy
-  binname: breezy-pyc
-  visiblename: breezy-pyc
-  version: 3.3.2
-  origversion: 3.3.2-r0
-  status: outdated
-  summary: Precompiled Python bytecode for breezy
-  maintainers:
-    - xpecex@outlook.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: breezy
-  binname: breezy
-  visiblename: breezy
-  version: 3.3.4
-  origversion: 3.3.4-r0
-  status: outdated
-  summary: Decentralized revision control system
-  maintainers:
-    - xpecex@outlook.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: breezy
-  binname: breezy-pyc
-  visiblename: breezy-pyc
-  version: 3.3.4
-  origversion: 3.3.4-r0
-  status: outdated
-  summary: Precompiled Python bytecode for breezy
-  maintainers:
-    - xpecex@outlook.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: breezy
-  binname: breezy
-  visiblename: breezy
-  version: 3.3.4
-  origversion: 3.3.4-r2
-  status: outdated
-  summary: Decentralized revision control system
-  maintainers:
-    - xpecex@outlook.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: breezy
-  binname: breezy-pyc
-  visiblename: breezy-pyc
-  version: 3.3.4
-  origversion: 3.3.4-r2
-  status: outdated
-  summary: Precompiled Python bytecode for breezy
-  maintainers:
-    - xpecex@outlook.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: breezy
-  binname: breezy
-  visiblename: breezy
-  version: 3.3.9
-  origversion: 3.3.9-r0
-  status: outdated
-  summary: Decentralized revision control system
-  maintainers:
-    - xpecex@outlook.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: breezy
-  binname: breezy-pyc
-  visiblename: breezy-pyc
-  version: 3.3.9
-  origversion: 3.3.9-r0
-  status: outdated
-  summary: Precompiled Python bytecode for breezy
-  maintainers:
-    - xpecex@outlook.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: breezy
-  binname: breezy
-  visiblename: breezy
-  version: 3.3.9
-  origversion: 3.3.9-r0
-  status: outdated
-  summary: Decentralized revision control system
-  maintainers:
-    - xpecex@outlook.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: breezy
-  binname: breezy-pyc
-  visiblename: breezy-pyc
-  version: 3.3.9
-  origversion: 3.3.9-r0
-  status: outdated
-  summary: Precompiled Python bytecode for breezy
-  maintainers:
-    - xpecex@outlook.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: breezy
-  binname: breezy
-  visiblename: breezy
-  version: 3.3.15
-  origversion: 3.3.15-r0
-  status: outdated
-  summary: Decentralized revision control system
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: breezy
-  binname: breezy-lang
-  visiblename: breezy-lang
-  version: 3.3.15
-  origversion: 3.3.15-r0
-  status: outdated
-  summary: Languages for package breezy
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_25_05
-  srcname: breezy
-  visiblename: breezy
-  version: 3.3.12
-  origversion: null
-  status: outdated
-  summary: Friendly distributed version control system
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: community
-  srcname: breezy
-  binname: breezy-pyc
-  visiblename: breezy-pyc
-  version: 3.3.15
-  origversion: 3.3.15-r0
-  status: outdated
-  summary: Precompiled Python bytecode for breezy
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: breezy
-  binname: breezy
-  visiblename: breezy
-  version: 3.3.15
-  origversion: 3.3.15-r3
-  status: outdated
-  summary: Decentralized revision control system
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: breezy
-  binname: breezy-lang
-  visiblename: breezy-lang
-  version: 3.3.15
-  origversion: 3.3.15-r3
-  status: outdated
-  summary: Languages for package breezy
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: breezy
-  binname: breezy-pyc
-  visiblename: breezy-pyc
-  version: 3.3.15
-  origversion: 3.3.15-r3
-  status: outdated
-  summary: Precompiled Python bytecode for breezy
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: breezy
-  binname: breezy
-  visiblename: breezy
-  version: 3.3.15
-  origversion: 3.3.15-r4
-  status: outdated
-  summary: Decentralized revision control system
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: breezy
-  binname: breezy-lang
-  visiblename: breezy-lang
-  version: 3.3.15
-  origversion: 3.3.15-r4
-  status: outdated
-  summary: Languages for package breezy
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: breezy
-  binname: breezy-pyc
-  visiblename: breezy-pyc
-  version: 3.3.15
-  origversion: 3.3.15-r4
-  status: outdated
-  summary: Precompiled Python bytecode for breezy
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: breezy
-  binname: breezy
-  visiblename: breezy
-  version: 3.3.15
-  origversion: 3.3.15-r4
-  status: outdated
-  summary: Decentralized revision control system
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: breezy
-  binname: breezy-lang
-  visiblename: breezy-lang
-  version: 3.3.15
-  origversion: 3.3.15-r4
-  status: outdated
-  summary: Languages for package breezy
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: breezy
-  binname: breezy-pyc
-  visiblename: breezy-pyc
-  version: 3.3.15
-  origversion: 3.3.15-r4
-  status: outdated
-  summary: Precompiled Python bytecode for breezy
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: debian_14
-  subrepo: forky/main
+- repo: pardus_21
+  subrepo: main
   srcname: breezy
   binnames:
     - brz
@@ -304,14 +7,341 @@
     - python3-breezy.tests
     - brz-doc
   visiblename: breezy
-  version: 3.3.22
-  origversion: 3.3.22-2
+  version: 3.1.0
+  origversion: 3.1.0-8
   status: outdated
   maintainers:
     - pkg-bazaar-maint@lists.alioth.debian.org
     - jelmer@debian.org
   categories:
     - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: breezy
+  binnames:
+    - brz
+    - python3-breezy
+    - python3-breezy.tests
+    - brz-doc
+  visiblename: breezy
+  version: 3.3.11
+  origversion: 3.3.11-1
+  status: outdated
+  maintainers:
+    - pkg-bazaar-maint@lists.alioth.debian.org
+    - jelmer@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: breezy
+  binnames:
+    - brz
+    - python3-breezy
+    - python3-breezy.tests
+    - brz-doc
+  visiblename: breezy
+  version: 3.3.11
+  origversion: 3.3.11-1
+  status: outdated
+  maintainers:
+    - pkg-bazaar-maint@lists.alioth.debian.org
+    - jelmer@debian.org
+  categories:
+    - misc
+- repo: alpine_3_18
+  subrepo: community
+  srcname: breezy
+  binname: breezy
+  visiblename: breezy
+  version: 3.3.2
+  origversion: 3.3.2-r0
+  status: outdated
+  summary: Decentralized revision control system
+  maintainers:
+    - xpecex@outlook.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_18
+  subrepo: community
+  srcname: breezy
+  binname: breezy-pyc
+  visiblename: breezy-pyc
+  version: 3.3.2
+  origversion: 3.3.2-r0
+  status: outdated
+  summary: Precompiled Python bytecode for breezy
+  maintainers:
+    - xpecex@outlook.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: breezy
+  binname: breezy
+  visiblename: breezy
+  version: 3.3.4
+  origversion: 3.3.4-r0
+  status: outdated
+  summary: Decentralized revision control system
+  maintainers:
+    - xpecex@outlook.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: breezy
+  binname: breezy-pyc
+  visiblename: breezy-pyc
+  version: 3.3.4
+  origversion: 3.3.4-r0
+  status: outdated
+  summary: Precompiled Python bytecode for breezy
+  maintainers:
+    - xpecex@outlook.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: breezy
+  binname: breezy
+  visiblename: breezy
+  version: 3.3.4
+  origversion: 3.3.4-r2
+  status: outdated
+  summary: Decentralized revision control system
+  maintainers:
+    - xpecex@outlook.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: breezy
+  binname: breezy-pyc
+  visiblename: breezy-pyc
+  version: 3.3.4
+  origversion: 3.3.4-r2
+  status: outdated
+  summary: Precompiled Python bytecode for breezy
+  maintainers:
+    - xpecex@outlook.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: breezy
+  binname: breezy
+  visiblename: breezy
+  version: 3.3.9
+  origversion: 3.3.9-r0
+  status: outdated
+  summary: Decentralized revision control system
+  maintainers:
+    - xpecex@outlook.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: breezy
+  binname: breezy-pyc
+  visiblename: breezy-pyc
+  version: 3.3.9
+  origversion: 3.3.9-r0
+  status: outdated
+  summary: Precompiled Python bytecode for breezy
+  maintainers:
+    - xpecex@outlook.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: breezy
+  binname: breezy
+  visiblename: breezy
+  version: 3.3.9
+  origversion: 3.3.9-r0
+  status: outdated
+  summary: Decentralized revision control system
+  maintainers:
+    - xpecex@outlook.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: breezy
+  binname: breezy-pyc
+  visiblename: breezy-pyc
+  version: 3.3.9
+  origversion: 3.3.9-r0
+  status: outdated
+  summary: Precompiled Python bytecode for breezy
+  maintainers:
+    - xpecex@outlook.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: breezy
+  binname: breezy
+  visiblename: breezy
+  version: 3.3.15
+  origversion: 3.3.15-r0
+  status: outdated
+  summary: Decentralized revision control system
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: breezy
+  binname: breezy-pyc
+  visiblename: breezy-pyc
+  version: 3.3.21
+  origversion: 3.3.21-r0
+  status: outdated
+  summary: Precompiled Python bytecode for breezy
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: breezy
+  binname: breezy-lang
+  visiblename: breezy-lang
+  version: 3.3.15
+  origversion: 3.3.15-r0
+  status: outdated
+  summary: Languages for package breezy
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: breezy
+  binname: breezy-pyc
+  visiblename: breezy-pyc
+  version: 3.3.15
+  origversion: 3.3.15-r0
+  status: outdated
+  summary: Precompiled Python bytecode for breezy
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: breezy
+  binname: breezy
+  visiblename: breezy
+  version: 3.3.15
+  origversion: 3.3.15-r3
+  status: outdated
+  summary: Decentralized revision control system
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: breezy
+  binname: breezy-lang
+  visiblename: breezy-lang
+  version: 3.3.15
+  origversion: 3.3.15-r3
+  status: outdated
+  summary: Languages for package breezy
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: breezy
+  binname: breezy-pyc
+  visiblename: breezy-pyc
+  version: 3.3.15
+  origversion: 3.3.15-r3
+  status: outdated
+  summary: Precompiled Python bytecode for breezy
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: breezy
+  binname: breezy
+  visiblename: breezy
+  version: 3.3.15
+  origversion: 3.3.15-r4
+  status: outdated
+  summary: Decentralized revision control system
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: breezy
+  binname: breezy-lang
+  visiblename: breezy-lang
+  version: 3.3.15
+  origversion: 3.3.15-r4
+  status: outdated
+  summary: Languages for package breezy
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: breezy
+  binname: breezy-pyc
+  visiblename: breezy-pyc
+  version: 3.3.15
+  origversion: 3.3.15-r4
+  status: outdated
+  summary: Precompiled Python bytecode for breezy
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: breezy
+  binname: breezy
+  visiblename: breezy
+  version: 3.3.21
+  origversion: 3.3.21-r0
+  status: outdated
+  summary: Decentralized revision control system
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: breezy
+  binname: breezy-lang
+  visiblename: breezy-lang
+  version: 3.3.21
+  origversion: 3.3.21-r0
+  status: outdated
+  summary: Languages for package breezy
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: homebrew
+  srcname: breezy
+  visiblename: breezy
+  version: 3.3.26
+  origversion: null
+  status: newest
+  summary: Version control system implemented in Python with multi-format support
 - repo: alt_p11
   srcname: breezy
   binnames:
@@ -340,12 +370,12 @@
     - breezy-doc
     - python3-module-breezy-tests
   visiblename: breezy
-  version: 3.3.22
-  origversion: 3.3.22-alt1
-  status: outdated
+  version: 3.3.26
+  origversion: 3.3.26-alt2
+  status: newest
   summary: Breezy is a fork of the Bazaar version control system
   maintainers:
-    - lakostis@altlinux.org
+    - glebfm@altlinux.org
   licenses:
     - GPL-2.0-or-later
   categories:
@@ -442,8 +472,8 @@
   srcname: breezy
   binname: breezy
   visiblename: breezy
-  version: 3.3.22
-  origversion: 3.3.22-1
+  version: 3.3.23
+  origversion: 3.3.23-1
   status: outdated
   summary: A decentralized revision control system with support for Bazaar and Git file formats
   licenses:
@@ -510,8 +540,19 @@
     - jelmer@debian.org
   categories:
     - misc
-- repo: kali_rolling
-  subrepo: main
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: breezy
+  binname: breezy
+  visiblename: breezy
+  version: 3.3.23
+  origversion: 3.3.23-1
+  status: outdated
+  summary: A decentralized revision control system with support for Bazaar and Git file formats
+  licenses:
+    - GPL-2.0-or-later
+- repo: debian_14
+  subrepo: forky/main
   srcname: breezy
   binnames:
     - brz
@@ -538,7 +579,24 @@
   visiblename: breezy
   version: 3.3.22
   origversion: 3.3.22-2
-  status: outdated
+  status: legacy
+  maintainers:
+    - pkg-bazaar-maint@lists.alioth.debian.org
+    - jelmer@debian.org
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: breezy
+  binnames:
+    - brz
+    - python3-breezy
+    - python3-breezy.tests
+    - brz-doc
+  visiblename: breezy
+  version: 3.3.26
+  origversion: 3.3.26-1
+  status: newest
   maintainers:
     - pkg-bazaar-maint@lists.alioth.debian.org
     - jelmer@debian.org
@@ -602,9 +660,9 @@
     - python3-breezy.tests
     - brz-doc
   visiblename: breezy
-  version: 3.3.22
-  origversion: 3.3.22-2
-  status: outdated
+  version: 3.3.26
+  origversion: 3.3.26-1
+  status: newest
   maintainers:
     - pkg-bazaar-maint@lists.alioth.debian.org
     - jelmer@debian.org
@@ -639,6 +697,18 @@
     - GPL-2.0-or-later AND (MIT OR Apache-2.0) AND Unicode-DFS-2016 AND Apache-2.0 AND MIT AND (Unlicense OR MIT)
   categories:
     - Unspecified
+- repo: pkgsrc_current
+  srcname: devel/breezy
+  binname: breezy
+  visiblename: devel/breezy
+  version: 3.3.12
+  origversion: null
+  status: outdated
+  summary: Friendly distributed version control system
+  maintainers:
+    - rhialto@netbsd.org
+  categories:
+    - devel
 - repo: fedora_41
   subrepo: release
   srcname: breezy
@@ -674,6 +744,23 @@
   categories:
     - Unspecified
 - repo: fedora_43
+  subrepo: updates
+  srcname: breezy
+  binnames:
+    - breezy
+    - breezy-doc
+    - breezy-debuginfo
+    - breezy-debugsource
+  visiblename: breezy
+  version: 3.3.17
+  origversion: 3.3.17-1.fc43
+  status: outdated
+  summary: Friendly distributed version control system
+  licenses:
+    - GPL-2.0-or-later AND (MIT OR Apache-2.0) AND Unicode-DFS-2016 AND MIT AND (Unlicense OR MIT)
+  categories:
+    - Unspecified
+- repo: fedora_43
   subrepo: release
   srcname: breezy
   binnames:
@@ -690,21 +777,25 @@
     - GPL-2.0-or-later AND (MIT OR Apache-2.0) AND Unicode-DFS-2016 AND Apache-2.0 AND MIT AND (Unlicense OR MIT)
   categories:
     - Unspecified
-- repo: fedora_43
+- repo: fedora_44
   subrepo: updates
   srcname: breezy
   binnames:
     - breezy
+    - breezy+git
+    - breezy+launchpad
+    - breezy+pgp
+    - breezy+paramiko
     - breezy-doc
     - breezy-debuginfo
     - breezy-debugsource
   visiblename: breezy
-  version: 3.3.17
-  origversion: 3.3.17-1.fc43
+  version: 3.3.21
+  origversion: 3.3.21-2.fc44
   status: outdated
   summary: Friendly distributed version control system
   licenses:
-    - GPL-2.0-or-later AND (MIT OR Apache-2.0) AND Unicode-DFS-2016 AND MIT AND (Unlicense OR MIT)
+    - GPL-2.0-or-later AND (MIT OR Apache-2.0) AND Unicode-DFS-2016 AND (Unlicense OR MIT)
   categories:
     - Unspecified
 - repo: fedora_44
@@ -726,38 +817,6 @@
   summary: Friendly distributed version control system
   licenses:
     - GPL-2.0-or-later AND (MIT OR Apache-2.0) AND Unicode-DFS-2016 AND MIT AND (Unlicense OR MIT)
-  categories:
-    - Unspecified
-- repo: nix_stable_24_11
-  srcname: breezy
-  visiblename: breezy
-  version: 3.3.7
-  origversion: null
-  status: outdated
-  summary: Friendly distributed version control system
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-only
-- repo: fedora_44
-  subrepo: updates
-  srcname: breezy
-  binnames:
-    - breezy
-    - breezy+git
-    - breezy+launchpad
-    - breezy+pgp
-    - breezy+paramiko
-    - breezy-doc
-    - breezy-debuginfo
-    - breezy-debugsource
-  visiblename: breezy
-  version: 3.3.21
-  origversion: 3.3.21-2.fc44
-  status: outdated
-  summary: Friendly distributed version control system
-  licenses:
-    - GPL-2.0-or-later AND (MIT OR Apache-2.0) AND Unicode-DFS-2016 AND (Unlicense OR MIT)
   categories:
     - Unspecified
 - repo: fedora_45
@@ -877,17 +936,27 @@
 - repo: homebrew
   srcname: breezy
   visiblename: breezy
-  version: 3.3.26
-  origversion: null
-  status: newest
-  summary: Version control system implemented in Python with multi-format support
-- repo: homebrew
-  srcname: breezy
-  visiblename: breezy
   version: HEAD
   origversion: null
   status: rolling
   summary: Version control system implemented in Python with multi-format support
+- repo: kali_rolling
+  subrepo: main
+  srcname: breezy
+  binnames:
+    - brz
+    - python3-breezy
+    - python3-breezy.tests
+    - brz-doc
+  visiblename: breezy
+  version: 3.3.22
+  origversion: 3.3.22-2
+  status: outdated
+  maintainers:
+    - pkg-bazaar-maint@lists.alioth.debian.org
+    - jelmer@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: dev-vcs/breezy
   visiblename: dev-vcs/breezy
@@ -976,6 +1045,20 @@
   visiblename: breezy
   version: 3.3.17
   origversion: 3.3.17-1.mga10
+  status: legacy
+  summary: Friendly distributed version control system
+  licenses:
+    - GPLv2+
+  categories:
+    - Development/Tools
+- repo: mageia_10
+  subrepo: core/updates
+  srcname: breezy
+  binnames:
+    - breezy
+  visiblename: breezy
+  version: 3.3.21
+  origversion: 3.3.21-1.mga10
   status: outdated
   summary: Friendly distributed version control system
   licenses:
@@ -1018,17 +1101,6 @@
   summary: A decentralized revision control system with support for Bazaar and Git file formats
   licenses:
     - GPL-2.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: breezy
-  binname: breezy
-  visiblename: breezy
-  version: 3.3.22
-  origversion: 3.3.22-1
-  status: outdated
-  summary: A decentralized revision control system with support for Bazaar and Git file formats
-  licenses:
-    - GPL-2.0-or-later
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: breezy
@@ -1046,6 +1118,28 @@
   srcname: breezy
   visiblename: breezy
   version: 3.3.7
+  origversion: null
+  status: outdated
+  summary: Friendly distributed version control system
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_24_11
+  srcname: breezy
+  visiblename: breezy
+  version: 3.3.7
+  origversion: null
+  status: outdated
+  summary: Friendly distributed version control system
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_25_05
+  srcname: breezy
+  visiblename: breezy
+  version: 3.3.12
   origversion: null
   status: outdated
   summary: Friendly distributed version control system
@@ -1169,57 +1263,6 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: pardus_21
-  subrepo: main
-  srcname: breezy
-  binnames:
-    - brz
-    - python3-breezy
-    - python3-breezy.tests
-    - brz-doc
-  visiblename: breezy
-  version: 3.1.0
-  origversion: 3.1.0-8
-  status: outdated
-  maintainers:
-    - pkg-bazaar-maint@lists.alioth.debian.org
-    - jelmer@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: breezy
-  binnames:
-    - brz
-    - python3-breezy
-    - python3-breezy.tests
-    - brz-doc
-  visiblename: breezy
-  version: 3.3.11
-  origversion: 3.3.11-1
-  status: outdated
-  maintainers:
-    - pkg-bazaar-maint@lists.alioth.debian.org
-    - jelmer@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: breezy
-  binnames:
-    - brz
-    - python3-breezy
-    - python3-breezy.tests
-    - brz-doc
-  visiblename: breezy
-  version: 3.3.11
-  origversion: 3.3.11-1
-  status: outdated
-  maintainers:
-    - pkg-bazaar-maint@lists.alioth.debian.org
-    - jelmer@debian.org
-  categories:
-    - misc
 - repo: pkgsrc_2026_2
   srcname: devel/breezy
   binname: breezy
@@ -1233,18 +1276,6 @@
   categories:
     - devel
 - repo: pkgsrc_2026_3
-  srcname: devel/breezy
-  binname: breezy
-  visiblename: devel/breezy
-  version: 3.3.12
-  origversion: null
-  status: outdated
-  summary: Friendly distributed version control system
-  maintainers:
-    - rhialto@netbsd.org
-  categories:
-    - devel
-- repo: pkgsrc_current
   srcname: devel/breezy
   binname: breezy
   visiblename: devel/breezy
@@ -1495,12 +1526,20 @@
     - jelmer@debian.org
   categories:
     - universe/misc
-- repo: wikidata
-  srcname: Q48852367
-  visiblename: Breezy
-  version: 3.3.23
-  origversion: null
-  status: outdated
-  summary: source version control software
-  licenses:
-    - GNU General Public License, version 2.0 or later
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: breezy
+  binnames:
+    - brz
+    - python3-breezy
+    - python3-breezy.tests
+    - brz-doc
+  visiblename: breezy
+  version: 3.3.26
+  origversion: 3.3.26-1
+  status: newest
+  maintainers:
+    - pkg-bazaar-maint@lists.alioth.debian.org
+    - jelmer@debian.org
+  categories:
+    - universe/misc
